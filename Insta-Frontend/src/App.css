@@ -40,3 +40,34 @@
 .read-the-docs {
   color: #888;
 }
+
+
+body {
+  background-color: #fafafa; 
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+input {
+  padding: 5px;
+  margin: 5px;
+}
+button {
+  padding: 5px 10px;
+  margin: 5px;
+}
+
+button {
+  background-color: #0095f6; /* Instagram blue for primary actions */
+  color: #ffffff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.unfollow {
+  background-color: #efefef; /* light gray for unfollow */
+  color: #262626;
+}
+
